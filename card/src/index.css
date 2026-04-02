@@ -1,0 +1,229 @@
+/* .container{
+  width: 400px;
+  height: 600px;
+  background-color: #f0f0f0;
+  border-radius: 10px;
+  display: flex;
+  justify-content: space-between;
+  padding: 20px;
+  overflow: hidden;
+}
+
+.card{
+  display: flex;
+  flex-direction: column;
+  justify-content: space-around;
+}
+
+
+.top{
+  display: flex;
+  flex-direction: row;
+  justify-content: space-between;
+  align-items: center;
+}
+.top .status{
+  background-color: rgb(103, 236, 127);
+  padding:  5px 10px;
+  border-radius: 20px;
+  font-size: 18px;
+}
+.top .price{
+  font-size: 20px;
+  color: rgb(69, 69, 69);
+}
+
+.image-section{
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin-bottom: 10px;
+}
+
+.image-section img {
+  width: 200px;
+  height: 200px;
+  border-radius: 50%;
+  object-fit: cover;
+  
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.info{
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  row-gap: 0px;
+}
+.info h2, p{
+  margin: 5px;
+}
+
+.info .company{
+  display: flex;
+  align-items: center;
+  column-gap: 5px;
+  justify-content: center;
+  color: rgb(0, 208, 255);
+}
+.skills{
+  margin-top: -10px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: row;
+  justify-content: space-evenly;
+  align-items: center;
+}
+
+.skills span{
+  background-color: #ffffff;
+  padding: 5px 10px;
+  border: 0.2px solid #969696;
+  border-radius: 20px;
+  font-size: 16px;
+}
+
+.skills  span:hover{
+  background-color: rgb(0, 208, 255);
+  color: #ffffff;
+  border: none;
+  cursor: pointer;
+}
+
+.desc{
+  margin-top: -10px;
+  padding: 0px 30px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: #454444;
+} */
+
+
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+
+}
+
+/* Body setup */
+body {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  background: #f3f4f6;
+  color: #333;
+}
+
+/* Centering helper */
+.container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+}
+
+/* Card */
+.card {
+  width: 320px;
+  background: #fff;
+  border-radius: 16px;
+  padding: 20px;
+  text-align: center;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  position: relative;
+  margin: 20px;
+}
+
+/* Top labels */
+.top {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status {
+  background: #4ade80;
+  color: white;
+  padding: 4px 10px;
+  border-radius: 999px;
+  font-size: 12px;
+}
+
+.price {
+  font-weight: 600;
+}
+
+/* Profile image */
+.image-section img {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  margin: 15px 0;
+  object-fit: cover;
+}
+
+/* Text styles */
+.role {
+  color: #6b7280;
+  font-size: 14px;
+}
+
+.company {
+  color: #3b82f6;
+  font-size: 14px;
+  margin-top: 4px;
+  display: flex;
+  justify-content: center;
+}
+
+/* Skills */
+.skills {
+  margin: 12px 0;
+}
+
+.skills span {
+  display: inline-block;
+  border: 1px solid #e5e7eb;
+  padding: 5px 10px;
+  border-radius: 999px;
+  margin: 4px;
+  font-size: 12px;
+}
+
+.skills .more {
+  background: #3b82f6;
+  color: white;
+  border: none;
+}
+
+/* Description */
+.desc {
+  font-size: 13px;
+  color: #6b7280;
+  margin: 12px 0;
+  line-height: 1.4;
+}
+
+/* Divider */
+hr {
+  border: none;
+  height: 1px;
+  background: #e5e7eb;
+  margin: 15px 0;
+}
+
+/* Button */
+.btn {
+  border: none;
+  background: none;
+  font-weight: 600;
+  letter-spacing: 1px;
+  cursor: pointer;
+}
